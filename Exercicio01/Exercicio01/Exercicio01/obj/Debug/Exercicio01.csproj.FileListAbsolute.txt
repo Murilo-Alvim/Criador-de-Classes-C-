@@ -1,0 +1,41 @@
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\PrimeiroSemestre\SantaAplicacoesDesktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\bin\Debug\Exercicio01.exe.config
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\PrimeiroSemestre\SantaAplicacoesDesktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\bin\Debug\Exercicio01.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\PrimeiroSemestre\SantaAplicacoesDesktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\bin\Debug\Exercicio01.pdb
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\PrimeiroSemestre\SantaAplicacoesDesktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.AssemblyReference.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\PrimeiroSemestre\SantaAplicacoesDesktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.Form1.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\PrimeiroSemestre\SantaAplicacoesDesktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.Properties.Resources.resources
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\PrimeiroSemestre\SantaAplicacoesDesktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.GenerateResource.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\PrimeiroSemestre\SantaAplicacoesDesktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.CoreCompileInputs.cache
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\PrimeiroSemestre\SantaAplicacoesDesktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.exe
+C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2025\PrimeiroSemestre\SantaAplicacoesDesktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.pdb
+C:\Users\Lorenzo\Desktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\bin\Debug\Exercicio01.exe.config
+C:\Users\Lorenzo\Desktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\bin\Debug\Exercicio01.exe
+C:\Users\Lorenzo\Desktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\bin\Debug\Exercicio01.pdb
+C:\Users\Lorenzo\Desktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.AssemblyReference.cache
+C:\Users\Lorenzo\Desktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.Form1.resources
+C:\Users\Lorenzo\Desktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.Properties.Resources.resources
+C:\Users\Lorenzo\Desktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.GenerateResource.cache
+C:\Users\Lorenzo\Desktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.CoreCompileInputs.cache
+C:\Users\Lorenzo\Desktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.exe
+C:\Users\Lorenzo\Desktop\Bim01Aula04\Parte II Desafio Prova\Exercicio01\Exercicio01\obj\Debug\Exercicio01.pdb
+C:\Users\Cliente\Downloads\Exercicio01\Exercicio01\Exercicio01\bin\Debug\Exercicio01.exe.config
+C:\Users\Cliente\Downloads\Exercicio01\Exercicio01\Exercicio01\bin\Debug\Exercicio01.exe
+C:\Users\Cliente\Downloads\Exercicio01\Exercicio01\Exercicio01\bin\Debug\Exercicio01.pdb
+C:\Users\Cliente\Downloads\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.AssemblyReference.cache
+C:\Users\Cliente\Downloads\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.Form1.resources
+C:\Users\Cliente\Downloads\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.Properties.Resources.resources
+C:\Users\Cliente\Downloads\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.GenerateResource.cache
+C:\Users\Cliente\Downloads\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.CoreCompileInputs.cache
+C:\Users\Cliente\Downloads\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.exe
+C:\Users\Cliente\Downloads\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.pdb
+D:\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.AssemblyReference.cache
+D:\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.Form1.resources
+D:\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.Properties.Resources.resources
+D:\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.GenerateResource.cache
+D:\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.CoreCompileInputs.cache
+D:\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.exe
+D:\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.pdb
+D:\Exercicio01\Exercicio01\Exercicio01\bin\Debug\Exercicio01.exe.config
+D:\Exercicio01\Exercicio01\Exercicio01\bin\Debug\Exercicio01.exe
+D:\Exercicio01\Exercicio01\Exercicio01\bin\Debug\Exercicio01.pdb
+D:\Exercicio01\Exercicio01\Exercicio01\obj\Debug\Exercicio01.csproj.SuggestedBindingRedirects.cache
